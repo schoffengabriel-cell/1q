@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de Tecnologia & Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Meu Blog de Tecnologia</h1>
+        <p>Bem-vindo ao espaço de artigos e novidades sobre desenvolvimento.</p>
+    </header>
+
+    <main>
+        <section class="container-posts">
+            <article class="card-post">
+                <img src="post1.svg" alt="Ilustração de Desenvolvimento Web">
+                <h2>Primeiro Artigo</h2>
+                <p>Confira os detalhes da nossa primeira publicação e descubra novas técnicas de desenvolvimento.</p>
+                <a href="#" class="btn-ler-materia" data-titulo="Primeiro Artigo">Ler artigo completo</a>
+            </article>
+
+            <article class="card-post">
+                <img src="post2.svg" alt="Ilustração de Processo Criativo e Design">
+                <h2>Segundo Artigo</h2>
+                <p>Veja os bastidores do nosso processo criativo e como organizamos nossos projetos de estilo.</p>
+                <a href="#" class="btn-ler-materia" data-titulo="Segundo Artigo">Ler artigo completo</a>
+            </article>
+
+            <article class="card-post">
+                <img src="post3.svg" alt="Ilustração de Otimização de Código CSS e HTML">
+                <h2>Terceiro Artigo</h2>
+                <p>Aprenda a otimizar o desempenho do seu site com dicas práticas de CSS e HTML.</p>
+                <a href="#" class="btn-ler-materia" data-titulo="Terceiro Artigo">Ler artigo completo</a>
+            </article>
+        </section>
+
+        <button class="btn-tema-escuro" aria-label="Alternar tema">🌙</button>
+    </main>
+
+    <!-- Modal para exibir o artigo completo ao clicar -->
+    <div id="modal-leitura" class="modal">
+        <div class="modal-conteudo">
+            <span class="fechar-modal">&times;</span>
+            <h2 id="modal-titulo">Título da Matéria</h2>
+            <div id="modal-corpo">
+                <p>Este é o conteúdo completo da matéria selecionada. Aqui você encontra todas as explicações detalhadas, exemplos práticos e código-fonte referentes ao tópico do artigo.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
